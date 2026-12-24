@@ -1,4 +1,5 @@
+# Website Checker
 
-#website checker
+## Project Purpose
 
-# branch experiment
+This project contains a Bash script that checks whether websites are reachable.
