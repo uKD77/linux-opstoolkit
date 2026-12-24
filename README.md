@@ -1,4 +1,4 @@
-# Website Checker
+# Linux Monitoring Toolkit.
 
 ## Project Purpose
 
